@@ -6,6 +6,8 @@
 
 3. Download `pallad-chromium` from the list of artifacts.
 
+![CleanShot 2023-12-19 at 16 49 06@2x](https://github.com/palladians/pallad/assets/16132011/e51d626f-3869-4bb9-b8df-8c67544d20ce)
+
 4. Unzip the archive
 
 1. Open Extensions tab of Chrome:
