@@ -8,12 +8,16 @@
 
 ![CleanShot 2023-12-19 at 16 49 06@2x](https://github.com/palladians/pallad/assets/16132011/e51d626f-3869-4bb9-b8df-8c67544d20ce)
 
-4. Unzip the archive
-
-1. Open Extensions tab of Chrome:
+4. Open Extensions tab of Chrome:
 
 ![CleanShot 2023-12-19 at 16 44 35@2x](https://github.com/palladians/pallad/assets/16132011/9a48e8a9-31fb-48a2-9331-e1dec73ead38)
 
-2. Enable `Developer mode`:
+5. Enable `Developer mode`:
 
 ![CleanShot 2023-12-19 at 16 45 33@2x](https://github.com/palladians/pallad/assets/16132011/a5552afc-5052-491a-b7ed-1fa5e785d348)
+
+6. Drag and drop the archive onto your Extensions tab in Chrome.
+
+7. Voilla, you should see `Pallad` now there:
+
+![CleanShot 2023-12-19 at 16 55 16@2x](https://github.com/palladians/pallad/assets/16132011/55b9da08-bd49-462b-ae86-4a72df57ea69)
