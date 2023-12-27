@@ -1,5 +1,11 @@
 ## Pallad Dev version setup guide
 
+### Prerequisite
+
+- Make sure you are signed in to GitHub at this point.
+
+### Beta installation
+
 1. Open the [Actions tab with latest `Extension CI` runs](https://github.com/palladians/pallad/actions/workflows/apps-extension-ci.yml?query=branch:main+is:success)
 
 2. Click at the newest item of the list.
