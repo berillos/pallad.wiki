@@ -27,3 +27,9 @@
 7. Voilla, you should see `Pallad` now there:
 
 ![CleanShot 2023-12-19 at 16 55 16@2x](https://github.com/palladians/pallad/assets/16132011/55b9da08-bd49-462b-ae86-4a72df57ea69)
+
+### Feedback
+
+Thank you for testing the Beta version of Pallad. Your feedback is invaluable to us as we strive to create a user-centered product. Please share your thoughts:
+- [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSdR257hmTqCVP9LNfs6qMdKnwGght3ieTE0fq82QB84mu1bHQ/viewform?fbzx=-2503676877306352012)
+- [Palladians Community Discord](https://discord.com/invite/ExzzfTGUnB)
