@@ -31,5 +31,5 @@
 ### Feedback
 
 Thank you for testing the Beta version of Pallad. Your feedback is invaluable to us as we strive to create a user-centered product. Please share your thoughts:
-- [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSdR257hmTqCVP9LNfs6qMdKnwGght3ieTE0fq82QB84mu1bHQ/viewform?fbzx=-2503676877306352012)
+- [Google Form](https://forms.gle/iMpatnVgeGuiSuS57)
 - [Palladians Community Discord](https://discord.com/invite/ExzzfTGUnB)
