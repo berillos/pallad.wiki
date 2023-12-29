@@ -28,6 +28,8 @@
 
 ![CleanShot 2023-12-19 at 16 55 16@2x](https://github.com/palladians/pallad/assets/16132011/55b9da08-bd49-462b-ae86-4a72df57ea69)
 
+8. To get MINA on Berkeley go to the [faucet](https://berkeley.minaexplorer.com/faucet), paste in your address and you'll can interact with the network!
+
 ### Feedback
 
 Thank you for testing the Beta version of Pallad. Your feedback is invaluable to us as we strive to create a user-centered product. Please share your thoughts:
